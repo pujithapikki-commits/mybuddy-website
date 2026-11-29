@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MyBuddy provides elderly patient assistance, companionship and guidance during hospital visits.">
+  <title>MyBuddy | Elderly Patient Assistance</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      color: #26352d;
+      background: #fff;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 7%;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px #0000000d;
+    }
+    .logo { font-size: 27px; font-weight: bold; color: #286344; }
+    nav a {
+      text-decoration: none;
+      color: #34483b;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+    .hero {
+      background: #eff5ef;
+      padding: 90px 8%;
+      text-align: center;
+    }
+    .hero small {
+      color: #36734f;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      margin: 18px 0;
+      color: #204b34;
+    }
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: #59685e;
+      font-size: 17px;
+    }
+    .btn {
+      display: inline-block;
+      background: #286344;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 6px;
+      font-weight: bold;
+    }
+    .btn.light {
+      background: transparent;
+      border: 1px solid #286344;
+      color: #286344;
+    }
+    section { padding: 75px 8%; }
+    .section-title {
+      text-align: center;
+      color: #24563a;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+    .intro {
+      max-width: 720px;
+      text-align: center;
+      margin: 0 auto 38px;
+      color: #68746c;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: #f7f9f6;
+      padding: 28px;
+      border-radius: 10px;
+      border: 1px solid #e7eee7;
+    }
+    .card h3 { color: #286344; margin-bottom: 10px; }
+    .about {
+      background: #f5f8f4;
+      text-align: center;
+    }
+    .steps {
+      max-width: 850px;
+      margin: auto;
+    }
+    .step {
+      padding: 20px;
+      margin: 12px 0;
+      background: #f7f9f6;
+      border-left: 4px solid #4d805d;
+      border-radius: 5px;
+    }
+    .locations { text-align: center; }
+    .contact {
+      background: #214c35;
+      color: white;
+      text-align: center;
+    }
+    .contact h2 { color: white; }
+    .contact p { margin: 12px auto 22px; }
+    .contact .btn {
+      background: white;
+      color: #24563a;
+    }
+    footer {
+      background: #172f22;
+      color: #dce8de;
+      padding: 25px 8%;
+      text-align: center;
+      font-size: 14px;
+    }
+    footer a { color: white; text-decoration: none; }
+    @media(max-width: 700px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; font-size: 12px; }
+      .hero { padding: 65px 6%; }
+      section { padding: 55px 6%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MyBuddy 💚</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <small>ELDERLY PATIENT ASSISTANCE</small>
+  <h1>Care that walks<br>beside them.</h1>
+  <p>
+    Making hospital visits easier for elderly people through
+    compassionate assistance, companionship and guidance.
+  </p>
+  <a class="btn" href="https://wa.me/919032200113">Book Assistance</a>
+  <a class="btn light" href="#services">Explore Services</a>
+</div>
+
+<section class="about" id="about">
+  <h2 class="section-title">When You Can't Be There, We Are.</h2>
+  <p class="intro">
+    MyBuddy is an elderly patient assistance service designed
+    to support families when their loved ones need help during
+    hospital visits. From entry to exit, we help make the journey
+    more comfortable and organized.
+  </p>
+</section>
+
+<section id="services">
+  <h2 class="section-title">How We Help</h2>
+  <p class="intro">
+    Thoughtful, non-medical assistance throughout the hospital visit.
+  </p>
+  <div class="cards">
+    <div class="card">
+      <h3>Hospital Assistance</h3>
+      <p>Guidance with hospital navigation, registration and visit coordination.</p>
+    </div>
+    <div class="card">
+      <h3>Test & Report Support</h3>
+      <p>Assistance with navigating diagnostic tests and collecting reports.</p>
+    </div>
+    <div class="card">
+      <h3>Pharmacy Assistance</h3>
+      <p>Support with visiting the pharmacy and collecting prescribed medicines.</p>
+    </div>
+    <div class="card">
+      <h3>Companionship</h3>
+      <p>A friendly companion to help elderly people feel supported during their visit.</p>
+    </div>
+    <div class="card">
+      <h3>Transport Assistance</h3>
+      <p>Transport arrangements according to the selected service package.</p>
+    </div>
+    <div class="card">
+      <h3>Family Updates</h3>
+      <p>Updates to family members during the assistance journey.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <h2 class="section-title">From Entry to Exit.</h2>
+  <p class="intro">
+    We aim to make every hospital visit simpler, more comfortable
+    and less overwhelming for elderly people and their families.
+    Our service is non-medical and does not replace professional
+    medical care.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">How It Works</h2>
+  <div class="steps">
+    <div class="step"><strong>01. Contact Us</strong><br>Share your requirements through WhatsApp.</div>
+    <div class="step"><strong>02. Choose Your Service</strong><br>Our team will explain the suitable assistance package.</div>
+    <div class="step"><strong>03. Confirm Your Booking</strong><br>Confirm the date, location and service details in advance.</div>
+    <div class="step"><strong>04. We're There</strong><br>Our assistant supports the hospital visit from entry to exit.</div>
+  </div>
+</section>
+
+<section class="locations">
+  <h2 class="section-title">Our Service Locations</h2>
+  <p class="intro">
+    MyBuddy is serving families in Rajahmundry and Hyderabad.
+    Contact us to confirm availability for your location and date.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let Us Be There for Your Loved Ones.</h2>
+  <p>Have a question or need assistance? Our team is just a message away.</p>
+  <a class="btn" href="https://wa.me/919032200113">WhatsApp: 9032200113</a>
+  <p>Instagram: @mybuddy_ete</p>
+</section>
+
+<footer>
+  <p><strong>MyBuddy | Elderly Patient Assistance</strong></p>
+  <p>When You Can't Be There, We Are.</p>
+  <p>© 2026 MyBuddy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
